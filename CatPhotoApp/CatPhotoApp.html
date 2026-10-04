@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    
     <title>CatPhotoApp</title>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Condensed:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./CatPhotoApp.css">
   </head>
   <body>
     <main>
       <h1>CatPhotoApp</h1>
-      <section>
+      <section id="photo">
         <h2>Cat Photos</h2>
         <p>Everyone loves <a href="https://cdn.freecodecamp.org/curriculum/cat-photo-app/running-cats.jpg">cute cats</a> online!</p>
         <p>See more <a target="_blank" href="https://freecatphotoapp.com">cat photos</a> in our gallery.</p>
@@ -15,22 +16,26 @@
       </section>
       <section>
         <h2>Cat Lists</h2>
+        <section class="list" >
         <h3>Things cats love:</h3>
         <ul>
           <li>catnip</li>
           <li>laser pointers</li>
           <li>lasagna</li>
         </ul>
+      </section>
         <figure>
           <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/lasagna.jpg" alt="A slice of lasagna on a plate.">
           <figcaption>Cats <em>love</em> lasagna.</figcaption>  
         </figure>
-        <h3>Top 3 things cats hate:</h3>
-        <ol>
+        <section class="list">
+          <h3>Top 3 things cats hate:</h3>
+          <ol>
           <li>flea treatment</li>
           <li>thunder</li>
           <li>other cats</li>
-        </ol>
+          </ol>
+        </section>
         <figure>
           <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg" alt="Two tabby kittens sleeping together on a couch.">
           <figcaption>Cats <strong>hate</strong> other cats.</figcaption>  

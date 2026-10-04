@@ -1,0 +1,21 @@
+body{
+    font-family: "Libre Caslon Condensed";
+    background-image: url("wallpaper.png");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+
+#photo {
+    background-color:burlywood;
+    border-style: outset;
+    border-width: 5px;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+.list{
+    border-style: dashed;
+    border-radius: 5px;
+}
